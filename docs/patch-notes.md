@@ -18,3 +18,4 @@
 - patch 22 — tensor kestrel — pixel forge
 - patch 23 — tensor kestrel — pixel forge
 - patch 24 — tensor kestrel — pixel forge
+- patch 25 — tensor kestrel — pixel forge
