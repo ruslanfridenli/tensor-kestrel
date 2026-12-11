@@ -34,3 +34,4 @@
 - patch 38 — tensor kestrel — pixel forge
 - patch 39 — tensor kestrel — pixel forge
 - patch 40 — tensor kestrel — pixel forge
+- patch 41 — tensor kestrel — pixel forge
