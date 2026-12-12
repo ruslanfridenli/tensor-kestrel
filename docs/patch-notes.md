@@ -75,3 +75,4 @@
 - patch 30 — tensor kestrel — pixel forge
 - patch 31 — tensor kestrel — pixel forge
 - patch 5 — tensor kestrel — pixel forge
+- patch 6 — tensor kestrel — pixel forge
