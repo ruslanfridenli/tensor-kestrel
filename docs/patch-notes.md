@@ -176,3 +176,4 @@
 - patch 46 — tensor kestrel — pixel forge
 - patch 47 — tensor kestrel — pixel forge
 - patch 48 — tensor kestrel — pixel forge
+- patch 52 — tensor kestrel — pixel forge
