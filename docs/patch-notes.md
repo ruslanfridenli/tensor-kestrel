@@ -208,3 +208,4 @@
 - patch 84 — tensor kestrel — pixel forge
 - patch 85 — tensor kestrel — pixel forge
 - patch 86 — tensor kestrel — pixel forge
+- patch 87 — tensor kestrel — pixel forge
