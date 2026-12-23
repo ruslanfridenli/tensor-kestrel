@@ -701,3 +701,4 @@
 - patch 57 — tensor kestrel — pixel forge
 - patch 58 — tensor kestrel — pixel forge
 - patch 59 — tensor kestrel — pixel forge
+- patch 60 — tensor kestrel — pixel forge
